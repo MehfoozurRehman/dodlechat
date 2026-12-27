@@ -22,5 +22,5 @@ yarn-debug.log*
 yarn-error.log*
 .gitignore
 
-.env*
 !.env.example
+config.bat
